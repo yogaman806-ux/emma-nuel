@@ -1,0 +1,54 @@
+body{
+    text-align:center;
+    background-color: black;
+     text-color: white;
+
+
+
+
+}
+form{margin-top: 100px;
+background-color: lightblue;
+margin-left: 70px;
+
+
+
+
+
+
+}
+.book{
+margin-top: 25px;
+margin-bottom: 50px;
+height:25px;
+width: 170px;
+border-radius: 10px;
+border: none;
+
+}
+label{
+font-size: 20px;
+color: white;
+
+
+
+}
+button{
+    margin-top: 35px;
+    border-radius: 10px;
+    border: none;
+    width: 70px;
+}
+.red{
+    border-radius: 10px;
+    border: none;
+    margin-top: 25px;
+}
+h1{
+    color: white;
+    font-size: 50px;
+}
+p{
+    color: white;
+    font-size: 30px;
+}
